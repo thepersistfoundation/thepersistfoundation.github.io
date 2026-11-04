@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>YAB Initial Assessment — The Persist Foundation</title>
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Youth Advisory Board initial assessment for students in The Persist Foundation program.">
+  <meta name="theme-color" content="#07330d">
+
+  <meta property="og:title" content="YAB Initial Assessment — The Persist Foundation">
+  <meta property="og:description" content="Until I Succeed! Scholarships for young people pursuing higher education.">
+  <meta property="og:image" content="https://thepersistfoundation.org/assets/og-image.jpg">
+  <meta property="og:url" content="https://thepersistfoundation.org/yab-assessment.html">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="The Persist Foundation home">
+        <img src="assets/tpf-seal.png" alt="" width="44" height="44">
+        <span class="brand-text">The Persist <span>Foundation</span></span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <a href="index.html#about">About</a>
+        <a href="index.html#programs">Programs</a>
+        <a href="scholarship.html">Scholarship</a>
+        <a href="index.html#gallery">Gallery</a>
+        <a href="index.html#involved">Get Involved</a>
+        <a href="index.html#contact">Contact</a>
+        <a href="index.html#donate" class="btn btn-gold btn-sm">Donate</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Youth Advisory Board</p>
+        <h1>YAB Initial Assessment</h1>
+        <p class="lead">This helps us see where you’re starting so we can measure your growth. It isn’t a test you pass or fail — answer honestly, and it’s okay to write “not sure yet.”</p>
+      </div>
+    </section>
+
+    <section class="section section-tint">
+      <div class="container narrow">
+        <form class="app-form" id="yab-form" action="https://formsubmit.co/thepersistfoundation@gmail.com" method="POST" novalidate>
+          <input type="hidden" name="_subject" value="YAB Initial Assessment">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_next" value="https://thepersistfoundation.org/yab-assessment-thanks.html">
+          <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <input type="hidden" name="Submitted at" id="yab-submitted">
+          <input type="hidden" name="E Self-rating mean (1-5)" id="yab-mean">
+
+          <fieldset>
+            <legend><span>1</span> About you</legend>
+            <div class="field-row">
+              <div class="field">
+                <label for="yab-name">Your full name <span class="req">*</span></label>
+                <input id="yab-name" name="Student name" type="text" autocomplete="name" required>
+              </div>
+              <div class="field">
+                <label for="yab-facilitator">Facilitator’s name <span class="req">*</span></label>
+                <input id="yab-facilitator" name="Facilitator" type="text" required>
+              </div>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="yab-date">Today’s date <span class="req">*</span></label>
+                <input id="yab-date" name="Administration date" type="date" required>
+              </div>
+              <div class="field">
+                <label for="yab-point">Which assessment is this? <span class="req">*</span></label>
+                <select id="yab-point" name="Assessment point" required>
+                  <option value="Baseline (initial)">Baseline (initial)</option>
+                  <option value="Week 10 (post)">Week 10 (post)</option>
+                </select>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend><span>A</span> Pathway knowledge</legend>
+            <p class="small-note">Fill in what you know for each option. It’s okay to leave a box blank or write “not sure.”</p>
+            <div class="pathway-grid">
+            <div class="pathway-card">
+              <h4>Four-year college</h4>
+              <div class="field">
+                <label for="a1-four-year-college-entrance-requirements">Entrance requirements</label>
+                <textarea id="a1-four-year-college-entrance-requirements" name="A1 Four-year college – Entrance requirements" rows="2"></textarea>
+              </div>
+              <div class="field">
+                <label for="a1-four-year-college-credential-earned">Credential earned</label>
+                <textarea id="a1-four-year-college-credential-earned" name="A1 Four-year college – Credential earned" rows="2"></textarea>
+              </div>
+              <div class="field">
+                <label for="a1-four-year-college-approximate-time">Approximate time</label>
+                <textarea id="a1-four-year-college-approximate-time" name="A1 Four-year college – Approximate time" rows="2"></textarea>
+              </div>
+              <div class="field">
+                <label for="a1-four-year-college-how-it-s-paid-for-aid-sources">How it’s paid for / aid sources</label>
+                <textarea id="a1-four-year-college-how-it-s-paid-for-aid-sources" name="A1 Four-year college – How it’s paid for / aid sources" rows="2"></textarea>
+              </div>
+            </div>
+            <div class="pathway-card">
+              <h4>Two-year program</h4>
+              <div class="field">
+                <label for="a2-two-year-program-entrance-requirements">Entrance requirements</label>
+                <textarea id="a2-two-year-program-entrance-requirements" name="A2 Two-year program – Entrance requirements" rows="2"></textarea>
+              </div>
+              <div class="field">
+                <label for="a2-two-year-program-credential-earned">Credential earned</label>
+                <textarea id="a2-two-year-program-credential-earned" name="A2 Two-year program – Credential earned" rows="2"></textarea>
+              </div>
+              <div class="field">
+                <label for="a2-two-year-program-approximate-time">Approximate time</label>
+                <textarea id="a2-two-year-program-approximate-time" name="A2 Two-year program – Approximate time" rows="2"></textarea>
+              </div>
+              <div class="field">
+                <label for="a2-two-year-program-how-it-s-paid-for-aid-sources">How it’s paid for / aid sources</label>
+                <textarea id="a2-two-year-program-how-it-s-paid-for-aid-sources" name="A2 Two-year program – How it’s paid for / aid sources" rows="2"></textarea>
+              </div>
+            </div>
+            <div class="pathway-card">
+              <h4>HBCU or PWI</h4>
+              <div class="field">
+                <label for="a3-hbcu-or-pwi-entrance-requirements">Entrance requirements</label>
+                <textarea id="a3-hbcu-or-pwi-entrance-requirements" name="A3 HBCU or PWI – Entrance requirements" rows="2"></textarea>
+              </div>
+              <div class="field">
+                <label for="a3-hbcu-or-pwi-credential-earned">Credential earned</label>
+                <textarea id="a3-hbcu-or-pwi-credential-earned" name="A3 HBCU or PWI – Credential earned" rows="2"></textarea>
+              </div>
+              <div class="field">
+                <label for="a3-hbcu-or-pwi-approximate-time">Approximate time</label>
+                <textarea id="a3-hbcu-or-pwi-approximate-time" name="A3 HBCU or PWI – Approximate time" rows="2"></textarea>
+              </div>
+              <div class="field">
+                <label for="a3-hbcu-or-pwi-how-it-s-paid-for-aid-sources">How it’s paid for / aid sources</label>
+                <textarea id="a3-hbcu-or-pwi-how-it-s-paid-for-aid-sources" name="A3 HBCU or PWI – How it’s paid for / aid sources" rows="2"></textarea>
+              </div>
+            </div>
+            <div class="pathway-card">
+              <h4>Registered apprenticeship</h4>
+              <div class="field">
+                <label for="a4-registered-apprenticeship-entrance-requirements">Entrance requirements</label>
+                <textarea id="a4-registered-apprenticeship-entrance-requirements" name="A4 Registered apprenticeship – Entrance requirements" rows="2"></textarea>
+              </div>
+              <div class="field">
+                <label for="a4-registered-apprenticeship-credential-earned">Credential earned</label>
+                <textarea id="a4-registered-apprenticeship-credential-earned" name="A4 Registered apprenticeship – Credential earned" rows="2"></textarea>
+              </div>
+              <div class="field">
+                <label for="a4-registered-apprenticeship-approximate-time">Approximate time</label>
+                <textarea id="a4-registered-apprenticeship-approximate-time" name="A4 Registered apprenticeship – Approximate time" rows="2"></textarea>
+              </div>
+              <div class="field">
+                <label for="a4-registered-apprenticeship-how-it-s-paid-for-aid-sources">How it’s paid for / aid sources</label>
+                <textarea id="a4-registered-apprenticeship-how-it-s-paid-for-aid-sources" name="A4 Registered apprenticeship – How it’s paid for / aid sources" rows="2"></textarea>
+              </div>
+            </div>
+            <div class="pathway-card">
+              <h4>Trade certification</h4>
+              <div class="field">
+                <label for="a5-trade-certification-entrance-requirements">Entrance requirements</label>
+                <textarea id="a5-trade-certification-entrance-requirements" name="A5 Trade certification – Entrance requirements" rows="2"></textarea>
+              </div>
+              <div class="field">
+                <label for="a5-trade-certification-credential-earned">Credential earned</label>
+                <textarea id="a5-trade-certification-credential-earned" name="A5 Trade certification – Credential earned" rows="2"></textarea>
+              </div>
+              <div class="field">
+                <label for="a5-trade-certification-approximate-time">Approximate time</label>
+                <textarea id="a5-trade-certification-approximate-time" name="A5 Trade certification – Approximate time" rows="2"></textarea>
+              </div>
+              <div class="field">
+                <label for="a5-trade-certification-how-it-s-paid-for-aid-sources">How it’s paid for / aid sources</label>
+                <textarea id="a5-trade-certification-how-it-s-paid-for-aid-sources" name="A5 Trade certification – How it’s paid for / aid sources" rows="2"></textarea>
+              </div>
+            </div>
+            <div class="pathway-card">
+              <h4>Direct entry to employment</h4>
+              <div class="field">
+                <label for="a6-direct-entry-to-employment-entrance-requirements">Entrance requirements</label>
+                <textarea id="a6-direct-entry-to-employment-entrance-requirements" name="A6 Direct entry to employment – Entrance requirements" rows="2"></textarea>
+              </div>
+              <div class="field">
+                <label for="a6-direct-entry-to-employment-credential-earned">Credential earned</label>
+                <textarea id="a6-direct-entry-to-employment-credential-earned" name="A6 Direct entry to employment – Credential earned" rows="2"></textarea>
+              </div>
+              <div class="field">
+                <label for="a6-direct-entry-to-employment-approximate-time">Approximate time</label>
+                <textarea id="a6-direct-entry-to-employment-approximate-time" name="A6 Direct entry to employment – Approximate time" rows="2"></textarea>
+              </div>
+              <div class="field">
+                <label for="a6-direct-entry-to-employment-how-it-s-paid-for-aid-sources">How it’s paid for / aid sources</label>
+                <textarea id="a6-direct-entry-to-employment-how-it-s-paid-for-aid-sources" name="A6 Direct entry to employment – How it’s paid for / aid sources" rows="2"></textarea>
+              </div>
+            </div>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="yab-pathway">My pathway <span class="req">*</span></label>
+                <input id="yab-pathway" name="A My pathway" type="text" required>
+              </div>
+              <div class="field">
+                <label for="yab-next">My next step in the next 90 days <span class="req">*</span></label>
+                <input id="yab-next" name="A My next step (90 days)" type="text" required>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend><span>B</span> Surveys (Parts B &amp; C)</legend>
+            <p class="small-note">Your facilitator will give you two short surveys to complete separately.</p>
+            <ul class="survey-links">
+              <li><strong>Survey 1:</strong> General Self-Efficacy Scale <span class="small-note">— link from your facilitator</span></li>
+              <li><strong>Survey 2:</strong> Sense of School Membership <span class="small-note">— link from your facilitator</span></li>
+            </ul>
+          </fieldset>
+
+          <fieldset>
+            <legend><span>D</span> Life and workplace readiness</legend>
+              <div class="field">
+                <label for="d1-name-two-items-on-a-pay-stub-besides-take-home-pay">1. Name two items on a pay stub besides take-home pay. <span class="req">*</span></label>
+                <textarea id="d1-name-two-items-on-a-pay-stub-besides-take-home-pay" name="D1 Name two items on a pay stub besides take-home pay." rows="2" required></textarea>
+              </div>
+              <div class="field">
+                <label for="d2-list-one-fixed-monthly-expense-and-one-flexible-monthly-expense">2. List one fixed monthly expense and one flexible monthly expense. <span class="req">*</span></label>
+                <textarea id="d2-list-one-fixed-monthly-expense-and-one-flexible-monthly-expense" name="D2 List one fixed monthly expense and one flexible monthly expense." rows="2" required></textarea>
+              </div>
+              <div class="field">
+                <label for="d3-what-does-a-credit-score-mostly-reflect">3. What does a credit score mostly reflect? <span class="req">*</span></label>
+                <textarea id="d3-what-does-a-credit-score-mostly-reflect" name="D3 What does a credit score mostly reflect?" rows="2" required></textarea>
+              </div>
+              <div class="field">
+                <label for="d4-what-is-one-thing-you-should-do-within-24-hours-after-an-informational-interview">4. What is one thing you should do within 24 hours after an informational interview? <span class="req">*</span></label>
+                <textarea id="d4-what-is-one-thing-you-should-do-within-24-hours-after-an-informational-interview" name="D4 What is one thing you should do within 24 hours after an informational interview?" rows="2" required></textarea>
+              </div>
+              <div class="field">
+                <label for="d5-write-one-question-you-would-ask-a-professional-in-your-chosen-pathway">5. Write one question you would ask a professional in your chosen pathway. <span class="req">*</span></label>
+                <textarea id="d5-write-one-question-you-would-ask-a-professional-in-your-chosen-pathway" name="D5 Write one question you would ask a professional in your chosen pathway." rows="2" required></textarea>
+              </div>
+          </fieldset>
+
+          <fieldset>
+            <legend><span>E</span> Rate yourself</legend>
+            <p class="small-note"><strong>1</strong> Not yet · <strong>2</strong> Beginning · <strong>3</strong> Developing · <strong>4</strong> Confident · <strong>5</strong> Strong</p>
+            <fieldset class="rating-item">
+              <legend>1. I can introduce myself and my community issue in about a minute. <span class="req">*</span></legend>
+              <div class="rate-row"><label class="rate"><input type="radio" name="E1 I can introduce myself and my community issue in about a minute." value="1" required><span>1</span><small>Not yet</small></label><label class="rate"><input type="radio" name="E1 I can introduce myself and my community issue in about a minute." value="2" required><span>2</span><small>Beginning</small></label><label class="rate"><input type="radio" name="E1 I can introduce myself and my community issue in about a minute." value="3" required><span>3</span><small>Developing</small></label><label class="rate"><input type="radio" name="E1 I can introduce myself and my community issue in about a minute." value="4" required><span>4</span><small>Confident</small></label><label class="rate"><input type="radio" name="E1 I can introduce myself and my community issue in about a minute." value="5" required><span>5</span><small>Strong</small></label></div>
+            </fieldset>
+            <fieldset class="rating-item">
+              <legend>2. I can explain why this issue matters to me personally. <span class="req">*</span></legend>
+              <div class="rate-row"><label class="rate"><input type="radio" name="E2 I can explain why this issue matters to me personally." value="1" required><span>1</span><small>Not yet</small></label><label class="rate"><input type="radio" name="E2 I can explain why this issue matters to me personally." value="2" required><span>2</span><small>Beginning</small></label><label class="rate"><input type="radio" name="E2 I can explain why this issue matters to me personally." value="3" required><span>3</span><small>Developing</small></label><label class="rate"><input type="radio" name="E2 I can explain why this issue matters to me personally." value="4" required><span>4</span><small>Confident</small></label><label class="rate"><input type="radio" name="E2 I can explain why this issue matters to me personally." value="5" required><span>5</span><small>Strong</small></label></div>
+            </fieldset>
+            <fieldset class="rating-item">
+              <legend>3. I can ask a professional a question they didn’t expect and stay composed. <span class="req">*</span></legend>
+              <div class="rate-row"><label class="rate"><input type="radio" name="E3 I can ask a professional a question they didn’t expect and stay composed." value="1" required><span>1</span><small>Not yet</small></label><label class="rate"><input type="radio" name="E3 I can ask a professional a question they didn’t expect and stay composed." value="2" required><span>2</span><small>Beginning</small></label><label class="rate"><input type="radio" name="E3 I can ask a professional a question they didn’t expect and stay composed." value="3" required><span>3</span><small>Developing</small></label><label class="rate"><input type="radio" name="E3 I can ask a professional a question they didn’t expect and stay composed." value="4" required><span>4</span><small>Confident</small></label><label class="rate"><input type="radio" name="E3 I can ask a professional a question they didn’t expect and stay composed." value="5" required><span>5</span><small>Strong</small></label></div>
+            </fieldset>
+            <fieldset class="rating-item">
+              <legend>4. I know how to request an informational interview. <span class="req">*</span></legend>
+              <div class="rate-row"><label class="rate"><input type="radio" name="E4 I know how to request an informational interview." value="1" required><span>1</span><small>Not yet</small></label><label class="rate"><input type="radio" name="E4 I know how to request an informational interview." value="2" required><span>2</span><small>Beginning</small></label><label class="rate"><input type="radio" name="E4 I know how to request an informational interview." value="3" required><span>3</span><small>Developing</small></label><label class="rate"><input type="radio" name="E4 I know how to request an informational interview." value="4" required><span>4</span><small>Confident</small></label><label class="rate"><input type="radio" name="E4 I know how to request an informational interview." value="5" required><span>5</span><small>Strong</small></label></div>
+            </fieldset>
+            <fieldset class="rating-item">
+              <legend>5. I have contributed an idea that changed a group decision. <span class="req">*</span></legend>
+              <div class="rate-row"><label class="rate"><input type="radio" name="E5 I have contributed an idea that changed a group decision." value="1" required><span>1</span><small>Not yet</small></label><label class="rate"><input type="radio" name="E5 I have contributed an idea that changed a group decision." value="2" required><span>2</span><small>Beginning</small></label><label class="rate"><input type="radio" name="E5 I have contributed an idea that changed a group decision." value="3" required><span>3</span><small>Developing</small></label><label class="rate"><input type="radio" name="E5 I have contributed an idea that changed a group decision." value="4" required><span>4</span><small>Confident</small></label><label class="rate"><input type="radio" name="E5 I have contributed an idea that changed a group decision." value="5" required><span>5</span><small>Strong</small></label></div>
+            </fieldset>
+            <fieldset class="rating-item">
+              <legend>6. I can lead part of a group activity. <span class="req">*</span></legend>
+              <div class="rate-row"><label class="rate"><input type="radio" name="E6 I can lead part of a group activity." value="1" required><span>1</span><small>Not yet</small></label><label class="rate"><input type="radio" name="E6 I can lead part of a group activity." value="2" required><span>2</span><small>Beginning</small></label><label class="rate"><input type="radio" name="E6 I can lead part of a group activity." value="3" required><span>3</span><small>Developing</small></label><label class="rate"><input type="radio" name="E6 I can lead part of a group activity." value="4" required><span>4</span><small>Confident</small></label><label class="rate"><input type="radio" name="E6 I can lead part of a group activity." value="5" required><span>5</span><small>Strong</small></label></div>
+            </fieldset>
+            <fieldset class="rating-item">
+              <legend>7. I can name people in my community who could help with my issue. <span class="req">*</span></legend>
+              <div class="rate-row"><label class="rate"><input type="radio" name="E7 I can name people in my community who could help with my issue." value="1" required><span>1</span><small>Not yet</small></label><label class="rate"><input type="radio" name="E7 I can name people in my community who could help with my issue." value="2" required><span>2</span><small>Beginning</small></label><label class="rate"><input type="radio" name="E7 I can name people in my community who could help with my issue." value="3" required><span>3</span><small>Developing</small></label><label class="rate"><input type="radio" name="E7 I can name people in my community who could help with my issue." value="4" required><span>4</span><small>Confident</small></label><label class="rate"><input type="radio" name="E7 I can name people in my community who could help with my issue." value="5" required><span>5</span><small>Strong</small></label></div>
+            </fieldset>
+            <fieldset class="rating-item">
+              <legend>8. I can explain the difference between a degree and a credential. <span class="req">*</span></legend>
+              <div class="rate-row"><label class="rate"><input type="radio" name="E8 I can explain the difference between a degree and a credential." value="1" required><span>1</span><small>Not yet</small></label><label class="rate"><input type="radio" name="E8 I can explain the difference between a degree and a credential." value="2" required><span>2</span><small>Beginning</small></label><label class="rate"><input type="radio" name="E8 I can explain the difference between a degree and a credential." value="3" required><span>3</span><small>Developing</small></label><label class="rate"><input type="radio" name="E8 I can explain the difference between a degree and a credential." value="4" required><span>4</span><small>Confident</small></label><label class="rate"><input type="radio" name="E8 I can explain the difference between a degree and a credential." value="5" required><span>5</span><small>Strong</small></label></div>
+            </fieldset>
+          </fieldset>
+
+          <fieldset>
+            <legend><span>H</span> Reflection</legend>
+              <div class="field">
+                <label for="h-why-does-the-issue-i-am-advocating-for-matter-to-me">Why does the issue I’m advocating for matter to me? Write 2–4 sentences. <span class="req">*</span></label>
+                <textarea id="h-why-does-the-issue-i-am-advocating-for-matter-to-me" name="H Why does the issue I am advocating for matter to me?" rows="5" required></textarea>
+              </div>
+          </fieldset>
+
+          <button type="submit" class="btn btn-green btn-block">Submit My Assessment</button>
+          <p class="form-note" id="yab-note" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="assets/tpf-seal.png" alt="" width="72" height="72">
+        <div>
+          <p class="footer-name">The Persist Foundation</p>
+          <p class="footer-motto">Until I Succeed!</p>
+        </div>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="index.html#about">About</a>
+        <a href="index.html#founder">Founder</a>
+        <a href="index.html#programs">Programs</a>
+        <a href="scholarship.html">Scholarship</a>
+        <a href="index.html#gallery">Gallery</a>
+        <a href="index.html#involved">Get Involved</a>
+        <a href="index.html#donate">Donate</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year"></span> The Persist Foundation Inc. · An Indianapolis-based scholarship and mentorship nonprofit</p>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

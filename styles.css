@@ -247,7 +247,7 @@ p  { margin: 0 0 1.1em; }
 .custom-amount span { display: block; font-size: .85rem; color: var(--muted); margin-bottom: .35rem; }
 
 /* Forms ------------------------------------------------------------------ */
-input[type="text"], input[type="email"], input[type="number"], select, textarea {
+input[type="text"], input[type="email"], input[type="number"], input[type="tel"], input[type="date"], select, textarea {
   width: 100%; font: inherit; font-size: 1rem; color: var(--ink);
   padding: .8rem 1rem; border-radius: 10px; border: 2px solid rgba(7, 51, 13, .15); background: var(--white);
   transition: border-color .2s ease;
@@ -409,6 +409,40 @@ textarea { resize: vertical; }
 .word-count.bad { color: #b3261e; }
 .hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
 .field.invalid input, .field.invalid textarea, .field.invalid select { border-color: #b3261e; }
+
+/* YAB assessment -------------------------------------------------------- */
+.pathway-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1.4rem; }
+.pathway-card { background: var(--cream); border-radius: 12px; padding: 1.1rem 1.1rem .2rem; border-top: 4px solid var(--gold); }
+.pathway-card h4 { margin: 0 0 .8rem; font-size: 1.05rem; color: var(--green-900); }
+.pathway-card .field { margin-bottom: .8rem; }
+.pathway-card label { font-size: .82rem; }
+.pathway-card textarea { font-size: .95rem; padding: .55rem .7rem; }
+.survey-links { list-style: none; padding: 0; margin: 0; }
+.survey-links li { padding: .8rem 1rem; background: var(--cream); border-radius: 10px; margin-bottom: .6rem; }
+.survey-links a { font-weight: 700; color: var(--green-900); }
+.app-form .rating-item { border: 0; padding: 0; margin: 0 0 1.3rem; }
+.app-form .rating-item legend {
+  display: block; font-family: var(--font-sans); font-size: .98rem; font-weight: 600; color: var(--ink);
+  border: 0; padding: 0; margin-bottom: .55rem;
+}
+.app-form .rating-item legend span { display: inline; width: auto; height: auto; background: none; border-radius: 0; font: inherit; }
+.rate-row { display: grid; grid-template-columns: repeat(5, 1fr); gap: .45rem; }
+.rate { cursor: pointer; position: relative; }
+.rate input { position: absolute; opacity: 0; pointer-events: none; }
+.rate span, .rate small { display: block; text-align: center; }
+.rate span {
+  font-weight: 800; padding: .55rem 0 .1rem; border: 2px solid rgba(7, 51, 13, .15); border-bottom: 0;
+  border-radius: 10px 10px 0 0; transition: all .2s ease;
+}
+.rate small {
+  font-size: .7rem; color: var(--muted); padding: 0 .2rem .5rem; border: 2px solid rgba(7, 51, 13, .15); border-top: 0;
+  border-radius: 0 0 10px 10px; transition: all .2s ease;
+}
+.rate input:checked + span, .rate input:checked + span + small { background: var(--green-900); color: var(--gold); border-color: var(--green-900); }
+.rate input:focus-visible + span { outline: 3px solid var(--gold); outline-offset: 2px; }
+.rating-item.invalid .rate span, .rating-item.invalid .rate small { border-color: #b3261e; }
+@media (max-width: 860px) { .pathway-grid { grid-template-columns: 1fr; } }
+@media (max-width: 420px) { .rate small { font-size: .6rem; } }
 
 /* Footer ----------------------------------------------------------------- */
 .site-footer { background: #041f08; color: rgba(255, 255, 255, .8); padding-top: 3.5rem; }

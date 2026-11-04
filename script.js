@@ -210,6 +210,56 @@ if (appForm) {
   });
 }
 
+// YAB initial assessment
+const yabForm = document.getElementById("yab-form");
+if (yabForm) {
+  const yabNote = document.getElementById("yab-note");
+  const dateInput = document.getElementById("yab-date");
+  const ratingItems = [...yabForm.querySelectorAll(".rating-item")];
+
+  // Default the administration date to today (local time); students can change it
+  const now = new Date();
+  dateInput.value = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`;
+
+  yabForm.addEventListener("submit", (e) => {
+    let firstBad = null;
+    yabForm.querySelectorAll("input:not([type=hidden]):not([type=radio]):not(.hp), select, textarea").forEach((input) => {
+      const ok = input.checkValidity() && !(input.required && input.value.trim() === "");
+      const field = input.closest(".field");
+      if (field) field.classList.toggle("invalid", !ok);
+      if (!ok && !firstBad) firstBad = input;
+    });
+
+    // Self-rating: every statement needs a 1-5 answer; send the mean for scoring
+    const scores = [];
+    ratingItems.forEach((item) => {
+      const picked = item.querySelector("input:checked");
+      item.classList.toggle("invalid", !picked);
+      if (picked) scores.push(Number(picked.value));
+      else if (!firstBad) firstBad = item.querySelector("input");
+    });
+
+    if (firstBad) {
+      e.preventDefault();
+      yabNote.textContent = "Please answer every required question (marked *). Empty boxes in Part A are okay.";
+      yabNote.className = "form-note error";
+      firstBad.focus();
+      return;
+    }
+
+    const mean = scores.reduce((a, b) => a + b, 0) / scores.length;
+    document.getElementById("yab-mean").value = mean.toFixed(2);
+    document.getElementById("yab-submitted").value = new Date().toLocaleString("en-US", { timeZone: "America/Indiana/Indianapolis" }) + " ET";
+    yabNote.textContent = "Submitting…";
+    yabNote.className = "form-note success";
+    yabForm.querySelector('button[type="submit"]').disabled = true;
+  });
+
+  window.addEventListener("pageshow", () => {
+    yabForm.querySelector('button[type="submit"]').disabled = false;
+  });
+}
+
 // Photo gallery lightbox
 const lightbox = document.getElementById("lightbox");
 if (lightbox && typeof lightbox.showModal === "function") {

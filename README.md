@@ -30,6 +30,13 @@ If the domain ever changes, update `CNAME`, the `og:image` / `og:url` tags and t
 Photos live in `assets/gallery/` and are listed in the `#gallery` section of `index.html` (one `<figure>` each, with alt text and a caption).
 Resize photos to about 1600px wide and strip location data before adding them. Add `g-wide` to a figure to make it span two columns.
 
+## YAB Initial Assessment
+`yab-assessment.html` (unlisted, not in the menu, hidden from search engines) collects Parts A, D, E and H of the
+Youth Advisory Board baseline / Week 10 assessment and emails each submission to `thepersistfoundation@gmail.com`
+via FormSubmit, including the self-rating mean. Parts B and C (published scales) are given separately in Google
+Forms — add their links in the "Surveys" box. Parts F (pitch recording) and G (exposure log) are handled by facilitators.
+Link to share with students: https://thepersistfoundation.org/yab-assessment.html
+
 ## Scholarship applications
 The form on `scholarship.html` is delivered by [FormSubmit](https://formsubmit.co) to `thepersistfoundation@gmail.com`
 as a formatted email (replying to it replies to the applicant).
