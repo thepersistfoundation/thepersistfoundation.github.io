@@ -22,10 +22,9 @@ If the domain ever changes, update `CNAME`, the `og:image` / `og:url` tags and t
 
 ## Contact & donations
 - Contact email: `thepersistfoundation@gmail.com` (the contact form opens the visitor's email app addressed to it).
-- Donations go to PayPal's donate page for the PayPal account registered to `thepersistfoundation@gmail.com`
-  (see the hidden `business` field on the donate form in `index.html`). Donors can choose a one-time or monthly gift.
-- To use a PayPal hosted button instead, replace the `business` hidden input with `<input type="hidden" name="hosted_button_id" value="...">`.
-<script type="module" src="https://donorbox.org/widgets.js" async></script><dbox-widget campaign="the-persist-foundation-scholarship-fund" type="donation_form" amount="30" enable-auto-scroll="true" show-content="true"></dbox-widget>
+- Donations are processed by Donorbox through the popup widget in the `#donate` section of `index.html`
+  (campaign `the-persist-foundation-scholarship-fund`). Donors can choose a one-time or monthly gift.
+- Backup option: a PayPal link sits below the Donorbox button, going to `thepersistfoundation@gmail.com`. Change or remove that link in the `#donate` section if the PayPal option changes.
 
 ## Photo gallery
 Photos live in `assets/gallery/` and are listed in the `#gallery` section of `index.html` (one `<figure>` each, with alt text and a caption).
@@ -48,4 +47,5 @@ as a formatted email (replying to it replies to the applicant).
 - For a new cycle, update those two dates plus the award, dates and pill text near the top of `scholarship.html`.
 
 ## Before launch
-- Confirm a PayPal **Business** account is registered to `thepersistfoundation@gmail.com`, then make a small test donation.
+- Confirm the Donorbox campaign `the-persist-foundation-scholarship-fund` is live and its payouts go to the right account, then make a small test donation.
+- Confirm the PayPal backup link opens a donation page for `thepersistfoundation@gmail.com`.
