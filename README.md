@@ -25,6 +25,7 @@ If the domain ever changes, update `CNAME`, the `og:image` / `og:url` tags and t
 - Donations go to PayPal's donate page for the PayPal account registered to `thepersistfoundation@gmail.com`
   (see the hidden `business` field on the donate form in `index.html`). Donors can choose a one-time or monthly gift.
 - To use a PayPal hosted button instead, replace the `business` hidden input with `<input type="hidden" name="hosted_button_id" value="...">`.
+<script type="module" src="https://donorbox.org/widgets.js" async></script><dbox-widget campaign="the-persist-foundation-scholarship-fund" type="donation_form" amount="30" enable-auto-scroll="true" show-content="true"></dbox-widget>
 
 ## Photo gallery
 Photos live in `assets/gallery/` and are listed in the `#gallery` section of `index.html` (one `<figure>` each, with alt text and a caption).
