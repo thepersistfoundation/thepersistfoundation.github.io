@@ -22,7 +22,7 @@ If the domain ever changes, update `CNAME`, the `og:image` / `og:url` tags and t
 
 ## Contact & donations
 - Contact email: `thepersistfoundation@gmail.com` (the contact form opens the visitor's email app addressed to it).
-- Donations are processed by Donorbox through the popup widget in the `#donate` section of `index.html`
+- Donations are processed by Donorbox through the inline donation form in the `#donate` section of `index.html`
   (campaign `the-persist-foundation-scholarship-fund`). Donors can choose a one-time or monthly gift.
 - Backup option: a PayPal link sits below the Donorbox button, going to `thepersistfoundation@gmail.com`. Change or remove that link in the `#donate` section if the PayPal option changes.
 
