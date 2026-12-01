@@ -381,30 +381,12 @@
           <p class="eyebrow">Donate</p>
           <h2>Fuel someone's persistence</h2>
           <p>Your gift funds scholarships, mentorship and leadership opportunities for young people who are determined to succeed. Every contribution — big or small — keeps someone moving forward.</p>
-          <p class="small">Donations are processed securely by PayPal. You can give with a PayPal account or a debit or credit card, and choose to make your gift monthly.</p>
+          <p class="small">Donations are processed securely by Donorbox. You can give with a debit or credit card and choose to make your gift monthly.</p>
         </div>
-        <form class="donate-card reveal" id="donate-form" action="https://www.paypal.com/donate" method="post" target="_blank">
-          <input type="hidden" name="business" value="thepersistfoundation@gmail.com">
-          <input type="hidden" name="item_name" value="Donation to The Persist Foundation">
-          <input type="hidden" name="currency_code" value="USD">
-          <input type="hidden" name="no_recurring" value="0">
-          <input type="hidden" name="amount" id="donate-amount" value="50">
-          <fieldset>
-            <legend>Choose an amount</legend>
-            <div class="amounts">
-              <label><input type="radio" name="preset" value="25"><span>$25</span></label>
-              <label><input type="radio" name="preset" value="50" checked><span>$50</span></label>
-              <label><input type="radio" name="preset" value="100"><span>$100</span></label>
-              <label><input type="radio" name="preset" value="250"><span>$250</span></label>
-            </div>
-            <label class="custom-amount">
-              <span>Or enter an amount</span>
-              <input type="number" min="1" step="1" id="donate-other" placeholder="$ Other" inputmode="numeric">
-            </label>
-          </fieldset>
-          <button type="submit" class="btn btn-gold btn-block">Donate <span id="donate-total">$50</span> with PayPal</button>
-          <p class="form-note" id="donate-note" role="status">You'll finish your gift securely on PayPal.</p>
-        </form>
+        <div class="donate-card reveal">
+          <script type="module" src="https://donorbox.org/widgets.js" async></script>
+          <dbox-widget campaign="the-persist-foundation-scholarship-fund" type="popup" button-label="Donate" button-type="regular" button-color="#0F77CC" button-size="medium" regular-position="left" amount="30" show-icon=""></dbox-widget>
+        </div>
       </div>
     </section>
 
